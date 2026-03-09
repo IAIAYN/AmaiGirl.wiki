@@ -10,7 +10,7 @@
 
 ## 项目构建
 
-TBD
+关于 AmaiGirl 在各平台上的构建详见[[项目构建]]。
 
 ## 本项目 Release 构建的平台
 
@@ -22,10 +22,10 @@ TBD
 
 ❕：还有不太严重的问题或可能存在隐性问题
 
-|构建平台|工具链|第三方库|状态|
-|:---:|:---:|:---:|:---:|
-|macOS 26 Aarch64|CMake 4.1.2, Clang 17.0.0|Cubism 5 SDK for Native R4_1, Qt 6.9.3|✅|
-|Windows 11 x86_64|CMake 4.3.0-rc2, MSVC 19.44.35223|Cubism 5 SDK for Native R4_1, Qt 6.9.3|✅|
-|Debian 12 x86_64|CMake 3.30.5, GCC 10.2.1|Cubism 5 SDK for Native R4_1, Qt 6.9.3|❕|
+|构建平台|IDE|工具链|第三方库|状态|
+|:---:|:---:|:---:|:---:|:---:|
+|macOS 26 Aarch64|VS Code|CMake 4.1.2, Clang 17.0.0|Cubism 5 SDK for Native R4_1, Qt 6.9.3|✅|
+|Windows 11 x86_64|VS Code|CMake 4.3.0-rc2, MSVC 19.44.35223|Cubism 5 SDK for Native R4_1, Qt 6.9.3|✅|
+|Debian 12 x86_64|VS Code|CMake 3.30.5, GCC 10.2.1|Cubism 5 SDK for Native R4_1, Qt 6.9.3|❕|
 
 
